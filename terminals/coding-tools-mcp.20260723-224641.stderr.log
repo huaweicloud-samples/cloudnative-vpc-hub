@@ -1,0 +1,30 @@
+coding-tools-mcp listening on http://127.0.0.1:8765/mcp (oauth2 enabled (server_url=dynamic request URL), profile=full)
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 401 -
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"GET /mcp HTTP/1.1" 401 -
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 401 -
+"POST /mcp HTTP/1.1" 401 -
+"POST /mcp HTTP/1.1" 401 -
+"POST /mcp HTTP/1.1" 401 -
+"POST /mcp HTTP/1.1" 401 -
+"GET /oauth/authorize?response_type=code&client_id=chatgpt&redirect_uri=https%3A%2F%2Fchatgpt.com%2Fconnector%2Foauth%2FCvKCEDbp4iDv&code_challenge=L28PtA2nFCgpHqljxWI_g9ceIroITVhrOOl36Vq1WCU&code_challenge_method=S256&resource=https%3A%2F%2F14kzntl6-8765.jpe1.devtunnels.ms&state=oauth_s_6a6239e64be481918d17d320601d85b1&ui_locales=zh-CN HTTP/1.1" 200 -
+"POST /oauth/authorize HTTP/1.1" 302 -
+"POST /oauth/token HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 401 -
+"GET /.well-known/oauth-protected-resource HTTP/1.1" 200 -
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"GET /.well-known/openid-configuration HTTP/1.1" 404 -
+MCP RPC method=initialize requested_protocol=2025-11-25 header_protocol=None
+MCP RPC error method=initialize code=-32602 message=Unsupported MCP protocol version
+"POST /mcp HTTP/1.1" 200 -
+MCP RPC method=initialize requested_protocol=2025-11-25 header_protocol=None
+MCP RPC error method=initialize code=-32602 message=Unsupported MCP protocol version
+"POST /mcp HTTP/1.1" 200 -
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"GET /.well-known/oauth-protected-resource HTTP/1.1" 200 -
+Terminated

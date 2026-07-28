@@ -1,0 +1,17 @@
+{
+  "output_dir": "E:\\code\\Coding-Tools-MCP\\work\\preprocessed-images",
+  "count": 1,
+  "outputs": [
+    {
+      "source": "C:\\Users\\Administrator\\Pictures\\Screenshots\\\u5c4f\u5e55\u622a\u56fe 2026-07-23 214705.png",
+      "output": "E:\\code\\Coding-Tools-MCP\\work\\preprocessed-images\\001-\u5c4f\u5e55\u622a\u56fe-2026-07-23-214705.jpg",
+      "kind": "resized",
+      "original_width": 1380,
+      "original_height": 1240,
+      "width": 1380,
+      "height": 1240,
+      "original_bytes": 199359,
+      "output_bytes": 174429
+    }
+  ]
+}
