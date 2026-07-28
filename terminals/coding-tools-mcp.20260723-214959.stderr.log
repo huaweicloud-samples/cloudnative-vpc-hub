@@ -1,0 +1,52 @@
+coding-tools-mcp listening on http://127.0.0.1:8765/mcp (oauth2 enabled (server_url=dynamic request URL), profile=full)
+
+===============================================================================
+Welcome to localhost.run!
+
+Follow your favourite reverse tunnel at [https://twitter.com/localhost_run].
+
+To set up and manage custom domains go to https://admin.localhost.run/
+
+More details on custom domains (and how to enable subdomains of your custom
+domain) at https://localhost.run/docs/custom-domains
+
+If you get a permission denied error check the faq for how to connect with a key or
+create a free tunnel without a key at [http://localhost:3000/docs/faq#generating-an-ssh-key].
+
+To explore using localhost.run visit the documentation site:
+https://localhost.run/docs/
+
+===============================================================================
+
+** your connection id is 045787f7-d354-4616-bb8b-ca0d06fdf934, please mention it if you send me a message about an issue. **
+
+"GET /.well-known/oauth-protected-resource HTTP/1.1" 200 -
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 401 -
+"GET /.well-known/oauth-protected-resource HTTP/1.1" 200 -
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"GET /.well-known/openid-configuration HTTP/1.1" 404 -
+"GET /oauth/authorize?response_type=code&client_id=chatgpt&redirect_uri=https%3A%2F%2Fchatgpt.com%2Fconnector%2Foauth%2F3vMfOMKVxjN4&code_challenge=uW7LPBsnPmi5kAjdZFYRiWffu9Odc3eB0nPWlSmHtOU&code_challenge_method=S256&resource=https%3A%2F%2Fbf95f6a375af68.lhr.life&state=oauth_s_6a621d2245808191af9a3a7396b08b6e&ui_locales=zh-CN HTTP/1.1" 200 -
+"GET /favicon.ico HTTP/1.1" 404 -
+"POST /oauth/authorize HTTP/1.1" 302 -
+"POST /oauth/token HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 401 -
+"GET /.well-known/oauth-protected-resource HTTP/1.1" 200 -
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"GET /.well-known/openid-configuration HTTP/1.1" 404 -
+"POST /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 202 -
+"GET /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 202 -
+"GET /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 200 -
+"GET /mcp HTTP/1.1" 200 -
+"GET /.well-known/openid-configuration HTTP/1.1" 404 -
+"GET /.well-known/oauth-protected-resource HTTP/1.1" 200 -
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 401 -
+"GET /favicon.ico HTTP/1.1" 404 -

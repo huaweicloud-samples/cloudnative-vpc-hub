@@ -1,0 +1,41 @@
+coding-tools-mcp listening on http://127.0.0.1:8765/mcp (oauth2 enabled (server_url=https://14kzntl6-8765.jpe1.devtunnels.ms))
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"POST /oauth/register HTTP/1.1" 201 -
+"POST /oauth/register HTTP/1.1" 201 -
+"GET /oauth/authorize?response_type=code&client_id=W8ONu4EFCjoXztPi22VUC2CsENmFtiBn&redirect_uri=http%3A%2F%2F127.0.0.1%2Fcallback&code_challenge=WJenn869SbdbWOriFwfKmWyo82107VzfeQGmCGJBLFc&code_challenge_method=S256&state=public-e2e&resource=https%3A%2F%2F14kzntl6-8765.jpe1.devtunnels.ms HTTP/1.1" 200 -
+"POST /oauth/authorize HTTP/1.1" 302 -
+"POST /oauth/token HTTP/1.1" 200 -
+"POST /oauth/token HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 202 -
+"POST /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 401 -
+"GET /.well-known/oauth-protected-resource HTTP/1.1" 200 -
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"GET /.well-known/openid-configuration HTTP/1.1" 404 -
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"GET /.well-known/openid-configuration HTTP/1.1" 404 -
+"POST /oauth/register HTTP/1.1" 201 -
+"GET /oauth/authorize?response_type=code&client_id=cSImrGEfuFUiK2E6N0Pa6f7Gd6x3snlD&redirect_uri=https%3A%2F%2Fchatgpt.com%2Fconnector%2Foauth%2FCvKCEDbp4iDv&code_challenge=V1Psuv5F7VMQDga0ZePuSeaco0ukjNIIXCEd6dqz_L0&code_challenge_method=S256&resource=https%3A%2F%2F14kzntl6-8765.jpe1.devtunnels.ms&state=oauth_s_6a6254c4cf74819182f7f34b26f2559b&ui_locales=zh-CN HTTP/1.1" 200 -
+"POST /oauth/authorize HTTP/1.1" 302 -
+"POST /oauth/token HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 401 -
+"GET /.well-known/oauth-protected-resource HTTP/1.1" 200 -
+"GET /.well-known/oauth-authorization-server HTTP/1.1" 200 -
+"GET /.well-known/openid-configuration HTTP/1.1" 404 -
+"POST /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 202 -
+"GET /mcp HTTP/1.1" 405 -
+"POST /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 202 -
+"GET /mcp HTTP/1.1" 405 -
+"POST /mcp HTTP/1.1" 200 -
+"GET /.well-known/openid-configuration HTTP/1.1" 404 -
+"GET / HTTP/1.1" 404 -
+devtunnel: Error connecting host tunnel session: Not authorizedUnauthorized. Refreshed tunnel access token is not valid. Tunnel service response status code: Unauthorized
+Request ID: 6975ac86-bda3-4d83-9dc8-a776bb0db88a

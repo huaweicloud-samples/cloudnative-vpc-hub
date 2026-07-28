@@ -1,0 +1,12 @@
+coding-tools-mcp listening on http://127.0.0.1:8765/mcp (oauth2 enabled (server_url=dynamic request URL), profile=full)
+"POST /oauth/authorize HTTP/1.1" 302 -
+"POST /oauth/token HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 202 -
+"POST /mcp HTTP/1.1" 200 -
+"POST /oauth/authorize HTTP/1.1" 302 -
+"POST /oauth/token HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 200 -
+"POST /mcp HTTP/1.1" 202 -
+"POST /mcp HTTP/1.1" 200 -
+Terminated
